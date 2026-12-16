@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elektron kutubxona</title>
+    <!-- Sizning CSS faylingiz -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- jQuery kutubxonasi (internet orqali ulanadi) -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <h2>📚E-Kutubxona</h2>
+        <nav>
+            <a href="#home">Bosh sahifa</a>
+            <a href="#books">Kitoblar</a>
+            <a href="#login">Kirish</a>
+        </nav>
+    </header>
+
+    <!-- Bosh sahifa qismi (Qidiruv inputi shu yerda turadi) -->
+    <section class="hero" id="home">
+        <h1>Elektron kutubxona xush kelibsiz!</h1>
+        <p>Sevimli kitoblaringizni toping va mutolaa qiling.</p>
+        
+        <!-- Qidiruv inputi (ID si searchInput bo'lishi shart) -->
+        <input type="text" id="searchInput" placeholder="Kitob nomini qidiring...">
+        
+        <a href="#books" class="btn">Kitoblarni ko'rish</a>
+    </section>
+
+    <!-- Kitoblar bo'limi -->
+    <section id="books">
+        <h2>📖Mashhur kitoblar</h2>
+        <div class="container">
+            
+            <!-- 1-kitob kartochkasi (.book-card klassi bor) -->
+            <div class="card book-card">
+                <div class="cover">📕</div>
+                <h3>O'tkan kunlar</h3>
+                <p>Abdulla Qodiriy</p>
+                <div class="card-buttons">
+                <button class="Oqish-btn" data-id="1">O'qish</button>
+                <button class="like-btn" title="Sevimlilarga qo'shish">🤍</button>
+            </div>
+            </div>
+
+            <!-- 2-kitob kartochkasi -->
+            <div class="card book-card">
+                <div class="cover">📗</div>
+                <h3>Mehrobdan chayon</h3>
+                <p>Abdulla Qodiriy</p>
+                <div class="card-buttons">
+                <button class="Oqish-btn" data-id="2">O'qish</button>
+                <button class="like-btn" title="Sevimlilarga qo'shish">🤍</button>
+            </div>
+            </div>
+
+            <!-- 3-kitob kartochkasi -->
+            <div class="card book-card">
+                <div class="cover">📘</div>
+                <h3>Shum bola</h3>
+                <p>G'afur G'ulom</p>
+                <div class="card-buttons">
+                <button class="Oqish-btn" data-id="3">O'qish</button>
+                <button class="like-btn" title="Sevimlilarga qo'shish">🤍</button>
+            </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Login (Kirish) bo'limi -->
+    <section id="login" class="login">
+        <h2>Elektron kutubxona kirish</h2>
+        <input type="text" id="loginInput" placeholder="Login yoki Pochta">
+        <input type="password" id="passInput" placeholder="Parol">
+        <button id="loginBtn">Kirish</button>
+        <button>Kirish</button>
+        <p id="loginMessage" style="margin-top: 10px; font-weight: bold;"></p>
+    </section>
+    <div id="bookModal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <h2 id="modalBookTitle">Kitob nomi</h2>
+        <p id="modalBookAuthor" style="color: gray; margin-bottom: 15px;">Muallif</p>
+        <div id="modalBookTitle" class="modal_desc">
+        </div>
+        </div>
+        <div class="modal-pagination">
+            <button id="prevPageBtn" type="button">⬅ Oldingi sahifa</button>
+            <span id="pageIndicator">1 / 1</span>
+            <button id="nextPageBtn" type="button">Keyingi sahifa ➡</button>
+        </div>
+        <p class="modal-desc">Bu yerda kitobning qisqacha mazmuni yoki mutolaa oynasi joylashadi. Hozircha ushbu kitobni onlayn o'qishingiz yoki yuklab olishingiz mumkin.</p>
+        <button class="btn" style="margin-top: 15px;">Mutolaani boshlash</button>
+    </div>
+</div>
+
+    <footer>
+        <p>&copy; 2026 Elektron kutubxona | Barcha huquqlar himoyalangan</p>
+    </footer>
+
+    <!-- JS faylingiz sahifa oxirida ulanadi -->
+    <script src="script.js"></script>
+</body>
+</html>
